@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.3.1",
+        "buildNumber":  5,
+        "releaseNotes":  [
+                             "Khi bị mời ra khỏi ghi chú chia sẻ, bản ghi chú hiển thị 1 lần trên danh sách kèm nhãn Đã bị mời ra; khi chạm vào sẽ hiện thông báo và tự xóa khỏi danh sách.",
+                             "Sửa công cụ Đổ màu: nhận diện chính xác vùng khép kín (hình tròn/hình vẽ sẵn hoặc nét vẽ tay khép kín, tự đóng khe hở nhỏ) để chỉ tô đúng vùng bên trong thay vì đổ tràn toàn nền.",
+                             "Bản cập nhật dùng để kiểm thử tính năng tự động tải ngầm OTA trong nền từ v1.3.0+4."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68427566,
+        "sha256":  "5B3118EF04B8A1C59FF08F4A26764021A64414836C74C5B23238F8ED4A105352",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1.apk",
+        "desktop":  {
+                        "version":  "1.3.1",
+                        "buildNumber":  5,
+                        "installerFileName":  "GNote-v1.3.1-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1-Setup.exe",
+                        "fileSizeBytes":  9780609,
+                        "sha256Installer":  "A8972BD732455FA01FE92EF21C07AC2A636EA65A1FD188881302D92A2459F032"
+                    }
+    },
+    {
         "version":  "1.3.0",
         "buildNumber":  4,
         "releaseNotes":  [
