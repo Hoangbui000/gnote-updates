@@ -3,43 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#691640">
+  <meta name="theme-color" content="#0b0e14">
   <meta name="referrer" content="no-referrer">
-  <title>GNote cho Android · Tải và cập nhật</title>
+  <title>GNote – Tải và cập nhật</title>
   <link rel="icon" href="gnote_logo.png">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
-  <header><strong>GNote</strong><nav><a href="#versions">Phiên bản</a><a href="#install">Cài đặt</a></nav></header>
-  <main>
-    <section id="invite" hidden>
-      <h2>Bạn được mời cùng chỉnh sửa</h2>
-      <p>Mở liên kết trên điện thoại Android, đăng nhập GNote rồi chọn Tham gia.</p>
-      <a class="button" id="open">Mở trong GNote</a>
-    </section>
-    <section class="cover">
-      <div>
-        <h1>GNote cho Android</h1>
-        <p>Ghi lại ý tưởng, phác thảo bản vẽ và sắp xếp công việc ngay cả khi không có mạng.</p>
-        <p id="status" role="status">Đang kiểm tra phiên bản…</p>
-        <a id="download" class="button" hidden>Tải APK</a>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-dot" aria-hidden="true">GN</div>
+        <div>
+          <div class="brand-name">GNote</div>
+          <div class="brand-sub">Tải và cập nhật</div>
+        </div>
       </div>
-      <img src="gnote_logo.png" alt="" width="220" height="220">
+      <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
+    </header>
+
+    <section class="hero-card" id="invite" hidden>
+      <h2>Bạn được mời cùng chỉnh sửa</h2>
+      <p>Mở liên kết trên điện thoại Android, đăng nhập GNote rồi chọn <strong>Tham gia</strong>.</p>
+      <a class="btn btn-primary" id="open">Mở trong GNote</a>
     </section>
-    <section id="versions">
+
+    <section class="hero-card">
+      <div id="badges" class="hero-badges" hidden>
+        <span class="pill pill-accent">PHIÊN BẢN MỚI NHẤT</span>
+        <span class="pill">Android 8.0+</span>
+        <span class="pill" id="latest-date"></span>
+        <span class="pill" id="latest-size"></span>
+      </div>
+      <h1 id="latest-title" aria-live="polite">Đang tải phiên bản mới nhất…</h1>
+      <p class="intro">GNote giúp bạn ghi chú, vẽ phác thảo và sắp xếp công việc trên Android. Bạn có thể làm việc ngoại tuyến, tự động sao lưu khi có mạng và mời người khác cùng chỉnh sửa.</p>
+      <details id="release-details" hidden>
+        <summary><span class="expand">Xem thêm</span><span class="collapse">Thu gọn</span></summary>
+        <h2>Có gì mới?</h2>
+        <ul id="latest-notes" class="notes-list"></ul>
+      </details>
+      <div class="cta-row">
+        <a id="download-apk-btn" class="btn btn-primary" hidden>Tải Android</a>
+        <a id="open-app-btn" href="gnote://update" class="btn btn-secondary">Mở GNote &amp; Cập nhật OTA</a>
+        <button id="copy-manifest-btn" type="button" class="btn btn-ghost">Sao chép link OTA</button>
+      </div>
+      <input id="manual-copy" aria-label="Liên kết OTA" readonly hidden>
+      <p class="muted update-hint">Đã cài GNote? Nếu trình duyệt không mở ứng dụng, vào <strong>Cài đặt</strong> trong GNote rồi chọn <strong>Kiểm tra cập nhật</strong>.</p>
+    </section>
+
+    <section class="guide-section" id="install-guide">
+      <h2 id="install">Hướng dẫn cài đặt và cập nhật trên Android</h2>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="step">1</div>
+          <div>
+            <h3>Cập nhật trong GNote</h3>
+            <p>Nhấn <strong>Mở GNote &amp; Cập nhật OTA</strong>. Khi có phiên bản mới, chọn <strong>Tải bản cập nhật</strong> rồi xác nhận cài đặt.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">2</div>
+          <div>
+            <h3>Tải APK trực tiếp</h3>
+            <p>Nhấn <strong>Tải Android</strong>, mở tệp APK trong thư mục Tải xuống rồi chọn <strong>Cài đặt</strong> hoặc <strong>Cập nhật</strong>.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">3</div>
+          <div>
+            <h3>Cấp quyền cài đặt</h3>
+            <p>Nếu Android yêu cầu, bật <strong>Cho phép từ nguồn này</strong> cho ứng dụng đã mở tệp APK rồi quay lại màn hình cài đặt.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">4</div>
+          <div>
+            <h3>Giữ an toàn cho ghi chú</h3>
+            <p>Nếu Android báo xung đột chữ ký, hãy giữ bản đang dùng. Bản Debug và bản phát hành dùng hai khóa khác nhau. Kiểm tra bản sao lưu Cloud trước khi chuyển bản.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="guide-section" id="versions" hidden>
       <h2>Lịch sử phiên bản</h2>
       <div id="releases"></div>
     </section>
-    <section id="install">
-      <h2>Cài đặt và cập nhật</h2>
-      <ol>
-        <li><b>Kiểm tra phiên bản</b><p>Trong GNote, mở Cài đặt và chọn Kiểm tra cập nhật ở cuối trang.</p></li>
-        <li><b>Tải tệp APK</b><p>Khi có phiên bản mới, xem các thay đổi rồi chọn Tải APK trên ứng dụng hoặc trang này.</p></li>
-        <li><b>Mở tệp trên Android</b><p>Chọn Cài đặt hoặc Cập nhật. Nếu Android báo xung đột chữ ký, hãy giữ bản đang dùng để tránh mất ghi chú.</p></li>
-      </ol>
-    </section>
   </main>
-  <footer>GNote cho Android 8.0 trở lên</footer>
+  <div id="toast" class="toast" role="status" hidden></div>
 </body>
 </html>
