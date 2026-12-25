@@ -1,18 +1,43 @@
 [
-  {
-    "version": "1.1.0",
-    "buildNumber": 2,
-    "releaseNotes": [
-      "Viết ghi chú có ảnh, chú thích, phông chữ và màu đánh dấu. Chèn bản vẽ và mở lại để chỉnh sửa.",
-      "Tạo sơ đồ, sắp xếp ghi chú theo thư mục, ghim nhiều mục và chọn ba kích thước widget.",
-      "Chọn nhiều thứ cho báo thức, bỏ một ngày trong lịch lặp và xem ngày lễ của nhiều quốc gia.",
-      "Đăng nhập bằng tên, email hoặc Google. Sao lưu lên Cloud, làm việc ngoại tuyến và chia sẻ lời mời cùng chỉnh sửa.",
-      "Kiểm tra và tải bản cập nhật trực tiếp trong GNote trên Android 8.0 trở lên."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 62039168,
-    "sha256": "2E8D1E18EBD4BBDF47D18019819AAFA86942316382E53F3023EFBEF9E229E559",
-    "releaseDate": "2026-12-25",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.1.0/GNote-v1.1.0.apk"
-  }
+    {
+        "version":  "1.2.0",
+        "buildNumber":  3,
+        "releaseNotes":  [
+                             "Hiển thị ảnh xem trước bản vẽ trực tiếp trên Widget màn hình chính Android (2x2, vừa và lớn) và tự động cập nhật khi sửa nét vẽ.",
+                             "Hiển thị avatar kèm tên người tham gia ở thanh tiêu đề của ghi chú/bản vẽ được chia sẻ, bổ sung lịch sử phiên bản và đá thành viên.",
+                             "Nâng cấp độ mượt khi vẽ trên Android bằng lớp vẽ tách biệt và bộ công cụ vẽ kiểu Paint (23 hình, 6 cọ, đổ màu, hút màu, chọn/xoay/lật, lớp vẽ, bảng màu).",
+                             "Cho phép chuyển đổi danh sách ghi chú giữa 1, 2 và 3 cột.",
+                             "Cải tiến lịch (chi tiết ngày lễ, công cụ tính ngày, nhấn giữ ngày), báo thức toàn màn hình và chia sẻ ghi chú/bản vẽ dạng chữ hoặc ảnh PNG.",
+                             "Hỗ trợ cập nhật trực tiếp (OTA) cho cả Android APK và Windows Desktop."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68247022,
+        "sha256":  "3E78B33990201621E9361919FFEE470CEAD164923F46ED9750FA51522D02EDFE",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0.apk",
+        "desktop":  {
+                        "version":  "1.2.0",
+                        "buildNumber":  3,
+                        "installerFileName":  "GNote-v1.2.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0-Setup.exe",
+                        "fileSizeBytes":  9770980,
+                        "sha256Installer":  "4AF5DD82137B46DADBEF642298F935A5AD1FA784E80A7AD337391BA356F9DD47"
+                    }
+    },
+    {
+        "version":  "1.1.0",
+        "buildNumber":  2,
+        "releaseNotes":  [
+                             "Viết ghi chú có ảnh, chú thích, phông chữ và màu đánh dấu. Chèn bản vẽ và mở lại để chỉnh sửa.",
+                             "Tạo sơ đồ, sắp xếp ghi chú theo thư mục, ghim nhiều mục và chọn ba kích thước widget.",
+                             "Chọn nhiều thứ cho báo thức, bỏ một ngày trong lịch lặp và xem ngày lễ của nhiều quốc gia.",
+                             "Đăng nhập bằng tên, email hoặc Google. Sao lưu lên Cloud, làm việc ngoại tuyến và chia sẻ lời mời cùng chỉnh sửa.",
+                             "Kiểm tra và tải bản cập nhật trực tiếp trong GNote trên Android 8.0 trở lên."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  62039168,
+        "sha256":  "2E8D1E18EBD4BBDF47D18019819AAFA86942316382E53F3023EFBEF9E229E559",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.1.0/GNote-v1.1.0.apk"
+    }
 ]

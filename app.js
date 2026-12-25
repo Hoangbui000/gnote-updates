@@ -157,14 +157,21 @@ async function loadVersions() {
   download.textContent = 'Tải Android v' + latest.version;
   download.hidden = false;
 
+  const desktopInfo = latest.desktop && typeof latest.desktop.installerUrl === 'string'
+    ? latest.desktop
+    : null;
+  const desktopBtn = get('download-desktop-btn');
+  if (desktopBtn && desktopInfo) {
+    desktopBtn.href = desktopInfo.installerUrl;
+    desktopBtn.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
+    desktopBtn.hidden = false;
+  }
+
   const inviteDownload = get('invite-download');
   if (inviteDownload) {
-    const desktop = latest.desktop && typeof latest.desktop.installerUrl === 'string'
-      ? latest.desktop
-      : null;
-    if (isWindows && desktop) {
-      inviteDownload.href = desktop.installerUrl;
-      inviteDownload.textContent = 'Tải Windows v' + (desktop.version || latest.version);
+    if (isWindows && desktopInfo) {
+      inviteDownload.href = desktopInfo.installerUrl;
+      inviteDownload.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
     } else {
       inviteDownload.href = latest.downloadUrl;
       inviteDownload.textContent = 'Tải GNote Android v' + latest.version;
