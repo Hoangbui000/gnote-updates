@@ -7,8 +7,8 @@
   <meta name="referrer" content="no-referrer">
   <title>GNote – Tải và cập nhật</title>
   <link rel="icon" href="gnote_logo.png">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script defer src="app.js?v=2"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <main class="shell">
@@ -25,8 +25,13 @@
 
     <section class="hero-card" id="invite" hidden>
       <h2>Bạn được mời cùng chỉnh sửa</h2>
-      <p>Mở liên kết trên điện thoại Android, đăng nhập GNote rồi chọn <strong>Tham gia</strong>.</p>
-      <a class="btn btn-primary" id="open">Mở trong GNote</a>
+      <p id="invite-status">Đang kiểm tra ứng dụng GNote trên thiết bị…</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" id="open">Mở trong GNote</a>
+        <a class="btn btn-secondary" id="invite-download" hidden>Tải GNote để tham gia</a>
+        <button id="copy-invite-btn" type="button" class="btn btn-ghost">Sao chép liên kết mời</button>
+      </div>
+      <p class="muted update-hint">1. Nếu đã cài GNote, bấm <strong>Mở trong GNote</strong> để vào thẳng ghi chú.<br>2. Nếu chưa cài, bấm <strong>Tải GNote để tham gia</strong>, cài xong đăng nhập rồi quay lại bấm <strong>Mở trong GNote</strong>.</p>
     </section>
 
     <section class="hero-card">
