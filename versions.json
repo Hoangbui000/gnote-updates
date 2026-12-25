@@ -1,5 +1,30 @@
 [
     {
+        "version":  "1.3.0",
+        "buildNumber":  4,
+        "releaseNotes":  [
+                             "Tự động tải ngầm và xác minh bản cập nhật OTA ngay trong nền khi đang sử dụng GNote, kèm thanh tiến độ và nút Cài đặt 1 chạm.",
+                             "Giảm mạnh chiếm dụng RAM trên Windows Desktop (cờ Chromium tiết kiệm bộ nhớ, tạm ngừng WebView2 khi thu nhỏ, giới hạn bộ nhớ đệm ảnh 12 MB và gắn lười các tab phụ).",
+                             "Cho phép thu gọn thanh chức năng bên trái Desktop thành dạng hamburger.",
+                             "Cho phép đổi tên thư mục nhanh bằng cách nhấn trực tiếp vào tên thư mục.",
+                             "Thêm mục đổi ngôn ngữ Tiếng Việt / English trong Cài đặt.",
+                             "Báo thức 1 lần đã reo vẫn hiển thị trong tab Lịch nhưng tự tắt công tắc; bật lại sẽ tự dời sang khung giờ tương lai kế tiếp."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68345598,
+        "sha256":  "1277282E5EEBDCFBA9829FA1A386FCBD53C24B7F7A2212ADD7E00738DB735B95",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0.apk",
+        "desktop":  {
+                        "version":  "1.3.0",
+                        "buildNumber":  4,
+                        "installerFileName":  "GNote-v1.3.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0-Setup.exe",
+                        "fileSizeBytes":  9778437,
+                        "sha256Installer":  "785A7B7FEDA9DCE905F6CD64867BAEC70B0E281CEB76C0BA555A52BA2AC3C952"
+                    }
+    },
+    {
         "version":  "1.2.0",
         "buildNumber":  3,
         "releaseNotes":  [
