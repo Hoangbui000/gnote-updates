@@ -1,5 +1,29 @@
 [
     {
+        "version":  "1.3.3",
+        "buildNumber":  7,
+        "releaseNotes":  [
+                             "Ẩn hoàn toàn avatar, tên và trạng thái của thành viên đã bị mời ra khỏi ghi chú chia sẻ (cả danh sách thành viên lẫn thanh tiêu đề).",
+                             "Widget tạo nhanh Android (2×1) mới dạng viên thuốc kem ấm kèm tổng số ghi chú hiện tại và 2 nút tròn Vẽ / Ghi chú (+).",
+                             "Thêm tính năng Ghi chú ẩn \u0026 Thư mục cá nhân (kéo sâu hơn 50% màn hình để mở, thông báo gọn \u0027Đã ẩn\u0027) với 3 công tắc bảo mật: Vân tay, Vẽ khóa 9 chấm và Mã PIN 6 số.",
+                             "Android: thêm Màn hình khóa trực tiếp với 2 chế độ chọn linh hoạt — Vẽ ngay thấy ngay (chọn ảnh nền chính) hoặc Cập nhật sau 1–2s (giữ nguyên 100% hình nền chính).",
+                             "Bỏ biểu tượng 4 ô vuông nhỏ trên thẻ ghi chú và tối ưu gọn gàng cấu trúc mã nguồn dự án."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68594599,
+        "sha256":  "A247ABCB2D14EEDED4B879B8882A47EC17E99521247EF6050C3B6D2D205CD240",
+        "releaseDate":  "2026-12-26",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3.apk",
+        "desktop":  {
+                        "version":  "1.3.3",
+                        "buildNumber":  7,
+                        "installerFileName":  "GNote-v1.3.3-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3-Setup.exe",
+                        "fileSizeBytes":  9794132,
+                        "sha256Installer":  "1DFD94E98A27E1A65B1B7029B77BABC6D37AAD79C90306BF74E917C16F02116E"
+                    }
+    },
+    {
         "version":  "1.3.2",
         "buildNumber":  6,
         "releaseNotes":  [
