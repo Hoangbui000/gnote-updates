@@ -162,7 +162,9 @@ async function loadVersions() {
     : null;
   const desktopBtn = get('download-desktop-btn');
   if (desktopBtn && desktopInfo) {
+    const fileName = desktopInfo.installerFileName || ('GNote-v' + (desktopInfo.version || latest.version) + '-Setup.exe');
     desktopBtn.href = desktopInfo.installerUrl;
+    desktopBtn.download = fileName;
     desktopBtn.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
     desktopBtn.hidden = false;
   }
@@ -170,7 +172,9 @@ async function loadVersions() {
   const inviteDownload = get('invite-download');
   if (inviteDownload) {
     if (isWindows && desktopInfo) {
+      const fileName = desktopInfo.installerFileName || ('GNote-v' + (desktopInfo.version || latest.version) + '-Setup.exe');
       inviteDownload.href = desktopInfo.installerUrl;
+      inviteDownload.download = fileName;
       inviteDownload.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
     } else {
       inviteDownload.href = latest.downloadUrl;

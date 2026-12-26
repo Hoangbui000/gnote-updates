@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.3.2",
+        "buildNumber":  6,
+        "releaseNotes":  [
+                             "Windows Desktop: thêm thanh kéo trái/phải đổi kích thước hai vùng Ghi chú \u0026 bản vẽ và vùng hiển thị/soạn thảo bên phải (tự lưu độ rộng, nhấn đúp để đặt lại mặc định).",
+                             "Bộ cài Windows Desktop hiển thị hộp thoại chọn thư mục lưu và cài đặt GNote, đồng thời tự ghi nhớ vị trí khi cập nhật OTA sau này.",
+                             "Bao gồm tối ưu RAM Desktop (CanvasKit CPU + giảm mức bộ nhớ khi chạy nền) và Chế độ Gọn (WinForms) tùy chọn, luôn mở Bản đầy đủ mặc định."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68427682,
+        "sha256":  "4D17A01BBBC5F43E024911AB06D33FB7D9AAC76F8525E1102052CBF351EC19CD",
+        "releaseDate":  "2026-12-26",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2.apk",
+        "desktop":  {
+                        "version":  "1.3.2",
+                        "buildNumber":  6,
+                        "installerFileName":  "GNote-v1.3.2-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2-Setup.exe",
+                        "fileSizeBytes":  9786826,
+                        "sha256Installer":  "5631AD4D61A475F63F4C9B82E2331A0B37A31609EDD8CE8D0131CDBDF08F779A"
+                    }
+    },
+    {
         "version":  "1.3.1",
         "buildNumber":  5,
         "releaseNotes":  [
