@@ -1,5 +1,27 @@
 [
     {
+        "version": "1.3.4",
+        "buildNumber": 8,
+        "releaseNotes": [
+            "Android đã sửa lỗi ghi chú chia sẻ còn hiện sau khi mở khóa ở chế độ “Vẽ ngay thấy ngay”. Màn hình chính hiển thị lại ảnh bạn đã chọn.",
+            "Tab Đồng hồ có giao diện tối, hiển thị thời gian còn lại trên từng báo thức và tách riêng Bấm giờ, Hẹn giờ. Nhấn nút ba chấm để xem chi tiết hoặc xóa báo thức.",
+            "GNote trên Windows nhận đúng phiên bản đã cài khi kiểm tra cập nhật."
+        ],
+        "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes": 68627587,
+        "sha256": "3699462EA1352AC19D3D0AD20F62A4566AA4AEB2309E1F9B198068309BA9079C",
+        "releaseDate": "2026-12-27",
+        "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4.apk",
+        "desktop": {
+            "version": "1.3.4",
+            "buildNumber": 8,
+            "installerFileName": "GNote-v1.3.4-Setup.exe",
+            "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4-Setup.exe",
+            "fileSizeBytes": 9796129,
+            "sha256Installer": "D6C110A27D7B1E82CB01D18963A6152A62903EA6243AD9FBF4ECC25DEC3CC79E"
+        }
+    },
+    {
         "version":  "1.3.3",
         "buildNumber":  7,
         "releaseNotes":  [
