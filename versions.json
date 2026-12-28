@@ -1,25 +1,47 @@
 [
     {
-        "version": "1.3.4",
-        "buildNumber": 8,
-        "releaseNotes": [
-            "Android đã sửa lỗi ghi chú chia sẻ còn hiện sau khi mở khóa ở chế độ “Vẽ ngay thấy ngay”. Màn hình chính hiển thị lại ảnh bạn đã chọn.",
-            "Tab Đồng hồ có giao diện tối, hiển thị thời gian còn lại trên từng báo thức và tách riêng Bấm giờ, Hẹn giờ. Nhấn nút ba chấm để xem chi tiết hoặc xóa báo thức.",
-            "GNote trên Windows nhận đúng phiên bản đã cài khi kiểm tra cập nhật."
-        ],
-        "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-        "fileSizeBytes": 68627587,
-        "sha256": "3699462EA1352AC19D3D0AD20F62A4566AA4AEB2309E1F9B198068309BA9079C",
-        "releaseDate": "2026-12-27",
-        "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4.apk",
-        "desktop": {
-            "version": "1.3.4",
-            "buildNumber": 8,
-            "installerFileName": "GNote-v1.3.4-Setup.exe",
-            "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4-Setup.exe",
-            "fileSizeBytes": 9796129,
-            "sha256Installer": "D6C110A27D7B1E82CB01D18963A6152A62903EA6243AD9FBF4ECC25DEC3CC79E"
-        }
+        "version":  "1.3.5",
+        "buildNumber":  9,
+        "releaseNotes":  [
+                             "Sửa lỗi ghi chú và bản vẽ chia sẻ trên màn hình khóa Android không tự cập nhật khi người dùng còn lại chỉnh sửa (hỗ trợ cả hai chế độ màn hình khóa, tự nối lại khi mở màn hình hoặc có mạng).",
+                             "Khắc phục tình trạng màn hình đen lâu khi mở GNote trên Android: hiện logo khởi động ngay lập tức, đưa tác vụ widget/báo thức/phông chữ ra nền sau khung hình đầu tiên và gắn lười các tab phụ.",
+                             "Tối ưu mở bản vẽ chung trên điện thoại (giữ đủ vùng tô, lớp, kiểu nét, chữ), chỉ báo bị mời ra khi xác nhận thành viên và cập nhật bộ logo GNote mới."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  69013803,
+        "sha256":  "DD4D98862013356C23D55B8EC22449A9157181BDBD4CE7855296C3DB611AAE50",
+        "releaseDate":  "2026-12-28",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5.apk",
+        "desktop":  {
+                        "version":  "1.3.5",
+                        "buildNumber":  9,
+                        "installerFileName":  "GNote-v1.3.5-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5-Setup.exe",
+                        "fileSizeBytes":  10038941,
+                        "sha256Installer":  "DC810AE832B9A6E91E2224726F76E5BA461937FEC2A00F02DC7357DAD33E4542"
+                    }
+    },
+    {
+        "version":  "1.3.4",
+        "buildNumber":  8,
+        "releaseNotes":  [
+                             "Android đã sửa lỗi ghi chú chia sẻ còn hiện sau khi mở khóa ở chế độ “Vẽ ngay thấy ngay”. Màn hình chính hiển thị lại ảnh bạn đã chọn.",
+                             "Tab Đồng hồ có giao diện tối, hiển thị thời gian còn lại trên từng báo thức và tách riêng Bấm giờ, Hẹn giờ. Nhấn nút ba chấm để xem chi tiết hoặc xóa báo thức.",
+                             "GNote trên Windows nhận đúng phiên bản đã cài khi kiểm tra cập nhật."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68627587,
+        "sha256":  "3699462EA1352AC19D3D0AD20F62A4566AA4AEB2309E1F9B198068309BA9079C",
+        "releaseDate":  "2026-12-27",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4.apk",
+        "desktop":  {
+                        "version":  "1.3.4",
+                        "buildNumber":  8,
+                        "installerFileName":  "GNote-v1.3.4-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4-Setup.exe",
+                        "fileSizeBytes":  9796129,
+                        "sha256Installer":  "D6C110A27D7B1E82CB01D18963A6152A62903EA6243AD9FBF4ECC25DEC3CC79E"
+                    }
     },
     {
         "version":  "1.3.3",
