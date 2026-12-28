@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.3.6",
+        "buildNumber":  10,
+        "releaseNotes":  [
+                             "Sửa triệt để lỗi treo màn hình chờ GNote trên Android khi Activity bị tải lại: giữ nguyên FlutterEngine qua FlutterEngineCache, thêm timeout khởi động 15 giây và vòng chờ khi tải lâu.",
+                             "Khắc phục tình trạng tự thoát/reload ứng dụng đang mở và reset bố cục màn hình chính trên HyperOS/Android 14: chỉ cập nhật màn hình khóa (FLAG_LOCK) khi tắt màn hình hoặc đang ở màn hình khóa (ngoại trừ lúc người dùng bấm đặt thủ công).",
+                             "Gộp và khử trùng các lần cập nhật màn hình khóa kèm debounce nét vẽ 1,2 giây giúp vẽ mượt và ổn định hơn."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68997419,
+        "sha256":  "6B4E600614597733D2D3B5F91C6186A29A7086552512F672F14DAAE539718C94",
+        "releaseDate":  "2026-12-29",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6.apk",
+        "desktop":  {
+                        "version":  "1.3.6",
+                        "buildNumber":  10,
+                        "installerFileName":  "GNote-v1.3.6-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6-Setup.exe",
+                        "fileSizeBytes":  10038571,
+                        "sha256Installer":  "54036C5B178E0271DFD2EC0E00BE77315F452818D922FB2B46868ED39C768FC5"
+                    }
+    },
+    {
         "version":  "1.3.5",
         "buildNumber":  9,
         "releaseNotes":  [
