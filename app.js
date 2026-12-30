@@ -1,6 +1,7 @@
 const get = id => document.getElementById(id);
 const INVITE_RE = /^(?:[A-F0-9]{32}|[A-Z0-9]{6})$/;
 const PORTAL_BASE = 'https://hoangbui000.github.io/gnote-updates/';
+const RELEASE_BASE = 'https://github.com/Hoangbui000/gnote-updates/releases/download';
 const isAndroid = /Android/i.test(navigator.userAgent);
 const isWindows = /Windows/i.test(navigator.userAgent);
 
@@ -21,8 +22,12 @@ function readInviteCode() {
   const raw = (hashParams.get('invite') || queryParams.get('invite') || '').trim().toUpperCase();
   if (INVITE_RE.test(raw)) return raw;
   if (queryParams.get('resume') === '1') {
-    const saved = (localStorage.getItem('gnote_pending_invite') || '').toUpperCase();
-    if (INVITE_RE.test(saved)) return saved;
+    try {
+      const saved = (localStorage.getItem('gnote_pending_invite') || '').toUpperCase();
+      if (INVITE_RE.test(saved)) return saved;
+    } catch {
+      return '';
+    }
   }
   return '';
 }
@@ -141,7 +146,7 @@ async function loadVersions() {
   for (const entry of versions) {
     const v = entry.version;
     if (!/^\d+\.\d+\.\d+$/.test(v) ||
-        entry.downloadUrl !== 'https://github.com/Hoangbui000/gnote-updates/releases/download/v' + v + '/GNote-v' + v + '.apk' ||
+        entry.downloadUrl !== RELEASE_BASE + '/v' + v + '/GNote-v' + v + '.apk' ||
         !Array.isArray(entry.releaseNotes)) throw new Error();
   }
 
@@ -157,25 +162,26 @@ async function loadVersions() {
   download.textContent = 'Tải Android v' + latest.version;
   download.hidden = false;
 
-  const desktopInfo = latest.desktop && typeof latest.desktop.installerUrl === 'string'
-    ? latest.desktop
-    : null;
-  const desktopBtn = get('download-desktop-btn');
-  if (desktopBtn && desktopInfo) {
-    const fileName = desktopInfo.installerFileName || ('GNote-v' + (desktopInfo.version || latest.version) + '-Setup.exe');
-    desktopBtn.href = desktopInfo.installerUrl;
-    desktopBtn.download = fileName;
-    desktopBtn.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
-    desktopBtn.hidden = false;
+  const desktopRelease = versions.find(row => {
+    if (!row.desktop) return false;
+    const version = row.desktop.version ?? row.version;
+    return /^\d+\.\d+\.\d+$/.test(version) &&
+      row.desktop.installerUrl === `${RELEASE_BASE}/v${version}/GNote-v${version}-Setup.exe`;
+  });
+  function setDesktopLink(button) {
+    const version = desktopRelease.desktop.version ?? desktopRelease.version;
+    button.href = desktopRelease.desktop.installerUrl;
+    button.download = `GNote-v${version}-Setup.exe`;
+    button.textContent = 'Tải Windows v' + version;
+    button.hidden = false;
   }
+  const desktopBtn = get('download-desktop-btn');
+  if (desktopBtn && desktopRelease) setDesktopLink(desktopBtn);
 
   const inviteDownload = get('invite-download');
   if (inviteDownload) {
-    if (isWindows && desktopInfo) {
-      const fileName = desktopInfo.installerFileName || ('GNote-v' + (desktopInfo.version || latest.version) + '-Setup.exe');
-      inviteDownload.href = desktopInfo.installerUrl;
-      inviteDownload.download = fileName;
-      inviteDownload.textContent = 'Tải Windows v' + (desktopInfo.version || latest.version);
+    if (isWindows && desktopRelease) {
+      setDesktopLink(inviteDownload);
     } else {
       inviteDownload.href = latest.downloadUrl;
       inviteDownload.textContent = 'Tải GNote Android v' + latest.version;
