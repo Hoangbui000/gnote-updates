@@ -12,7 +12,19 @@
     "fileSizeBytes": 69197243,
     "sha256": "9B7B331944E4CEEB2493895B73D0E2AF9AD42BD1BDAD546CBCD4CCF44CC59449",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7.apk"
+    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7.apk",
+    "desktop": {
+      "version": "1.3.7",
+      "buildNumber": 11,
+      "installerFileName": "GNote-v1.3.7-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7-Setup.exe",
+      "fileSizeBytes": 10041345,
+      "sha256Installer": "BBB5E5DEA5775BF1A247550068AD49BEC3CEE7802A36E70B1FB28B3C1412729A",
+      "releaseNotes": [
+        "Báo thức trên Windows hỗ trợ tùy chọn tự xóa sau khi reo.",
+        "Sửa lỗi lưu tiêu đề khi quay lại nhanh từ Checklist và cải thiện cách tải ghi chú có ảnh hoặc bản vẽ."
+      ]
+    }
   },
   {
     "version": "1.3.6",
