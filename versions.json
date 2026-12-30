@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.7.0",
+    "buildNumber": 16,
+    "releaseNotes": [
+      "Liên kết ghi chú, duyệt sơ đồ tương tác và tạo ghi chú từ mẫu có sẵn hoặc mẫu riêng.",
+      "Mở ghi chú nổi trên Android sau khi cho phép hiển thị trên ứng dụng khác. Theo dõi thói quen theo tuần và chuỗi ngày liên tiếp.",
+      "Ghim, sắp xếp ghi chú và khôi phục từ thùng rác trong 30 ngày. Thêm thẻ, tìm kiếm chung, mục Hôm nay và nhắc việc Checklist.",
+      "Ghi âm, chuyển giọng nói thành chữ, nhận dạng văn bản từ ảnh, quét tài liệu và xuất PDF.",
+      "Nên nâng cấp tất cả thiết bị cùng tài khoản lên 1.7.0 trước khi chỉnh sửa liên kết hoặc mẫu."
+    ],
+    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+    "fileSizeBytes": 107859433,
+    "sha256": "8922249DF32B6F54AFCA848EDE3C5DAD40931ED498056E6441EFE69A994F84DD",
+    "releaseDate": "2026-12-31",
+    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0.apk",
+    "desktop": {
+      "version": "1.7.0",
+      "buildNumber": 16,
+      "installerFileName": "GNote-v1.7.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0-Setup.exe",
+      "fileSizeBytes": 10277125,
+      "sha256Installer": "6F452126A3B7CE0FF01AF980DCC39866192AD82EF6730F715CBADABF41EBD039",
+      "releaseNotes": [
+        "Dán nhiều ghi chú lên Desktop, sửa trực tiếp, tùy chỉnh màu sắc, độ đục, vị trí và chế độ luôn ở trên. Có thể tắt khôi phục khi đăng nhập Windows trong menu giấy.",
+        "Liên kết ghi chú, khám phá sơ đồ, dùng mẫu cá nhân và theo dõi thói quen.",
+        "Thùng rác 30 ngày, ghim, thẻ, tìm kiếm chung, Hôm nay và nhắc việc Checklist.",
+        "Ghi âm, nhận dạng văn bản và xuất PDF. Nên dùng 1.7.0 trên mọi thiết bị cùng tài khoản."
+      ]
+    }
+  },
+  {
     "version": "1.3.7",
     "buildNumber": 11,
     "releaseNotes": [
