@@ -1,5 +1,35 @@
 [
   {
+    "version": "2.0.0",
+    "buildNumber": 17,
+    "releaseNotes": [
+      "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
+      "Trong ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
+      "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
+      "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm."
+    ],
+    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+    "fileSizeBytes": 107974205,
+    "sha256": "E9FE073794E27418501D8C36CA591FE9ABE45EC1EF2628A551D8A519350886B2",
+    "releaseDate": "2026-12-31",
+    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0.apk",
+    "desktop": {
+      "version": "2.0.0",
+      "buildNumber": 17,
+      "installerFileName": "GNote-v2.0.0-Setup.exe",
+      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0-Setup.exe",
+      "fileSizeBytes": 10284568,
+      "sha256Installer": "1D6FAD8448B250BA55560AB6DCC4A0C9C0E978003E10DC138614A7888E11942D",
+      "releaseNotes": [
+        "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
+        "Trong bản đầy đủ, mở ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
+        "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
+        "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
+        "Bộ cài Windows x64 chưa ký Authenticode."
+      ]
+    }
+  },
+  {
     "version": "1.7.0",
     "buildNumber": 16,
     "releaseNotes": [
