@@ -1,321 +1,347 @@
 [
-  {
-    "version": "2.0.1",
-    "buildNumber": 18,
-    "releaseNotes": [
-      "Trợ lý AI dùng tài khoản GNote, không cần nhập khóa Gemini. Cần Internet, tối đa 10 lượt mỗi tài khoản mỗi ngày tùy hạn mức chung.",
-      "Khi bạn nhấn Gửi tới Gemini, máy chủ GNote chuyển đoạn văn bản đã chọn và yêu cầu tới Google. Tránh gửi thông tin nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
-      "Lịch bổ sung 43 dịp quốc tế. Vuốt hoặc kéo ngang để đổi tháng. Xem quốc gia, ngày dương, ngày âm, thời lượng và ý nghĩa của ngày lễ trong phần chi tiết.",
-      "Đã bỏ mục Sơ đồ và mẫu cùng tính năng tạo mẫu ghi chú. Ghi chú cũ, liên kết và sơ đồ tư duy trong trình soạn thảo vẫn được giữ lại.",
-      "Phóng lớn logo gốc và bỏ dòng chữ bên dưới."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 108127257,
-    "sha256": "F026E8E9D2AFF391596BF6D0718558D03E38BB1270D4FBC8B1483AC19E6649E1",
-    "releaseDate": "2027-01-01",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.1/GNote-v2.0.1.apk",
-    "desktop": {
-      "version": "2.0.1",
-      "buildNumber": 18,
-      "installerFileName": "GNote-v2.0.1-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.1/GNote-v2.0.1-Setup.exe",
-      "fileSizeBytes": 10413811,
-      "sha256Installer": "BA4C9952BD6036110E21EAE51B7FACD40F0D91B6D668890AC08BDC1966D5277B",
-      "releaseNotes": [
-        "Trợ lý AI dùng tài khoản GNote, không cần nhập khóa Gemini. Cần Internet, tối đa 10 lượt mỗi tài khoản mỗi ngày tùy hạn mức chung.",
-        "Khi bạn nhấn Gửi tới Gemini, máy chủ GNote chuyển đoạn văn bản đã chọn và yêu cầu tới Google. Tránh gửi thông tin nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
-        "Lịch bổ sung 43 dịp quốc tế. Vuốt hoặc kéo ngang để đổi tháng. Xem quốc gia, ngày dương, ngày âm, thời lượng và ý nghĩa của ngày lễ trong phần chi tiết.",
-        "Đã bỏ mục Sơ đồ và mẫu cùng tính năng tạo mẫu ghi chú. Ghi chú cũ, liên kết và sơ đồ tư duy trong trình soạn thảo vẫn được giữ lại.",
-        "Phóng lớn logo gốc và bỏ dòng chữ bên dưới.",
-        "Bộ cài Windows x64 chưa ký Authenticode."
-      ]
+    {
+        "version":  "2.0.2",
+        "buildNumber":  19,
+        "releaseNotes":  [
+                             "Tối ưu cấu trúc dự án, loại bỏ tài liệu cũ, tài nguyên trùng lặp và gói phụ thuộc không sử dụng.",
+                             "Cập nhật tài liệu kiến trúc và đồng bộ toàn bộ mã nguồn GNote 2.0 lên kho lưu trữ."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  108007755,
+        "sha256":  "239F139302DBAAF172384AA405AA13198D5DE10A50CF5F9FF73E7C0062231260",
+        "releaseDate":  "2027-01-01",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.2/GNote-v2.0.2.apk",
+        "desktop":  {
+                        "version":  "2.0.2",
+                        "buildNumber":  19,
+                        "installerFileName":  "GNote-v2.0.2-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.2/GNote-v2.0.2-Setup.exe",
+                        "fileSizeBytes":  10415305,
+                        "sha256Installer":  "AF312ED8762780AD790F84FA69E041C5BA958C302319D54543C557BB3BD723F0",
+                        "releaseNotes":  [
+                                             "Tối ưu cấu trúc dự án, loại bỏ tài liệu cũ, tài nguyên trùng lặp và gói phụ thuộc không sử dụng.",
+                                             "Cập nhật tài liệu kiến trúc và đồng bộ toàn bộ mã nguồn GNote 2.0 lên kho lưu trữ.",
+                                             "Bộ cài Windows x64 chưa ký Authenticode."
+                                         ]
+                    }
+    },
+    {
+        "version":  "2.0.1",
+        "buildNumber":  18,
+        "releaseNotes":  [
+                             "Trợ lý AI dùng tài khoản GNote, không cần nhập khóa Gemini. Cần Internet, tối đa 10 lượt mỗi tài khoản mỗi ngày tùy hạn mức chung.",
+                             "Khi bạn nhấn Gửi tới Gemini, máy chủ GNote chuyển đoạn văn bản đã chọn và yêu cầu tới Google. Tránh gửi thông tin nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
+                             "Lịch bổ sung 43 dịp quốc tế. Vuốt hoặc kéo ngang để đổi tháng. Xem quốc gia, ngày dương, ngày âm, thời lượng và ý nghĩa của ngày lễ trong phần chi tiết.",
+                             "Đã bỏ mục Sơ đồ và mẫu cùng tính năng tạo mẫu ghi chú. Ghi chú cũ, liên kết và sơ đồ tư duy trong trình soạn thảo vẫn được giữ lại.",
+                             "Phóng lớn logo gốc và bỏ dòng chữ bên dưới."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  108127257,
+        "sha256":  "F026E8E9D2AFF391596BF6D0718558D03E38BB1270D4FBC8B1483AC19E6649E1",
+        "releaseDate":  "2027-01-01",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.1/GNote-v2.0.1.apk",
+        "desktop":  {
+                        "version":  "2.0.1",
+                        "buildNumber":  18,
+                        "installerFileName":  "GNote-v2.0.1-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.1/GNote-v2.0.1-Setup.exe",
+                        "fileSizeBytes":  10413811,
+                        "sha256Installer":  "BA4C9952BD6036110E21EAE51B7FACD40F0D91B6D668890AC08BDC1966D5277B",
+                        "releaseNotes":  [
+                                             "Trợ lý AI dùng tài khoản GNote, không cần nhập khóa Gemini. Cần Internet, tối đa 10 lượt mỗi tài khoản mỗi ngày tùy hạn mức chung.",
+                                             "Khi bạn nhấn Gửi tới Gemini, máy chủ GNote chuyển đoạn văn bản đã chọn và yêu cầu tới Google. Tránh gửi thông tin nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
+                                             "Lịch bổ sung 43 dịp quốc tế. Vuốt hoặc kéo ngang để đổi tháng. Xem quốc gia, ngày dương, ngày âm, thời lượng và ý nghĩa của ngày lễ trong phần chi tiết.",
+                                             "Đã bỏ mục Sơ đồ và mẫu cùng tính năng tạo mẫu ghi chú. Ghi chú cũ, liên kết và sơ đồ tư duy trong trình soạn thảo vẫn được giữ lại.",
+                                             "Phóng lớn logo gốc và bỏ dòng chữ bên dưới.",
+                                             "Bộ cài Windows x64 chưa ký Authenticode."
+                                         ]
+                    }
+    },
+    {
+        "version":  "2.0.0",
+        "buildNumber":  17,
+        "releaseNotes":  [
+                             "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
+                             "Trong ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
+                             "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
+                             "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  107974205,
+        "sha256":  "E9FE073794E27418501D8C36CA591FE9ABE45EC1EF2628A551D8A519350886B2",
+        "releaseDate":  "2026-12-31",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0.apk",
+        "desktop":  {
+                        "version":  "2.0.0",
+                        "buildNumber":  17,
+                        "installerFileName":  "GNote-v2.0.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0-Setup.exe",
+                        "fileSizeBytes":  10284568,
+                        "sha256Installer":  "1D6FAD8448B250BA55560AB6DCC4A0C9C0E978003E10DC138614A7888E11942D",
+                        "releaseNotes":  [
+                                             "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
+                                             "Trong bản đầy đủ, mở ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
+                                             "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
+                                             "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
+                                             "Bộ cài Windows x64 chưa ký Authenticode."
+                                         ]
+                    }
+    },
+    {
+        "version":  "1.7.0",
+        "buildNumber":  16,
+        "releaseNotes":  [
+                             "Liên kết ghi chú, duyệt sơ đồ tương tác và tạo ghi chú từ mẫu có sẵn hoặc mẫu riêng.",
+                             "Mở ghi chú nổi trên Android sau khi cho phép hiển thị trên ứng dụng khác. Theo dõi thói quen theo tuần và chuỗi ngày liên tiếp.",
+                             "Ghim, sắp xếp ghi chú và khôi phục từ thùng rác trong 30 ngày. Thêm thẻ, tìm kiếm chung, mục Hôm nay và nhắc việc Checklist.",
+                             "Ghi âm, chuyển giọng nói thành chữ, nhận dạng văn bản từ ảnh, quét tài liệu và xuất PDF.",
+                             "Nên nâng cấp tất cả thiết bị cùng tài khoản lên 1.7.0 trước khi chỉnh sửa liên kết hoặc mẫu."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  107859433,
+        "sha256":  "8922249DF32B6F54AFCA848EDE3C5DAD40931ED498056E6441EFE69A994F84DD",
+        "releaseDate":  "2026-12-31",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0.apk",
+        "desktop":  {
+                        "version":  "1.7.0",
+                        "buildNumber":  16,
+                        "installerFileName":  "GNote-v1.7.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0-Setup.exe",
+                        "fileSizeBytes":  10277125,
+                        "sha256Installer":  "6F452126A3B7CE0FF01AF980DCC39866192AD82EF6730F715CBADABF41EBD039",
+                        "releaseNotes":  [
+                                             "Dán nhiều ghi chú lên Desktop, sửa trực tiếp, tùy chỉnh màu sắc, độ đục, vị trí và chế độ luôn ở trên. Có thể tắt khôi phục khi đăng nhập Windows trong menu giấy.",
+                                             "Liên kết ghi chú, khám phá sơ đồ, dùng mẫu cá nhân và theo dõi thói quen.",
+                                             "Thùng rác 30 ngày, ghim, thẻ, tìm kiếm chung, Hôm nay và nhắc việc Checklist.",
+                                             "Ghi âm, nhận dạng văn bản và xuất PDF. Nên dùng 1.7.0 trên mọi thiết bị cùng tài khoản."
+                                         ]
+                    }
+    },
+    {
+        "version":  "1.3.7",
+        "buildNumber":  11,
+        "releaseNotes":  [
+                             "Giữ đủ năm mục điều hướng, sắp xếp lại bốn tab Đồng hồ và đặt nút đổi màu nền cạnh lựa chọn ngôn ngữ.",
+                             "Gộp tên và nội dung báo thức vào một ô, hiển thị tên nhạc chuông mặc định và cho phép xóa từng báo thức sau khi reo.",
+                             "Nhấn giữ một Checklist để ghim danh sách đó ra màn hình chính trên thiết bị hỗ trợ.",
+                             "Giữ kích thước danh sách khi kéo biểu tượng ổ khóa và dành chỗ cho đồng hồ hệ thống trên hình nền màn hình khóa."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  69197243,
+        "sha256":  "9B7B331944E4CEEB2493895B73D0E2AF9AD42BD1BDAD546CBCD4CCF44CC59449",
+        "releaseDate":  "2026-12-30",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7.apk",
+        "desktop":  {
+                        "version":  "1.3.7",
+                        "buildNumber":  11,
+                        "installerFileName":  "GNote-v1.3.7-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7-Setup.exe",
+                        "fileSizeBytes":  10041345,
+                        "sha256Installer":  "BBB5E5DEA5775BF1A247550068AD49BEC3CEE7802A36E70B1FB28B3C1412729A",
+                        "releaseNotes":  [
+                                             "Báo thức trên Windows hỗ trợ tùy chọn tự xóa sau khi reo.",
+                                             "Sửa lỗi lưu tiêu đề khi quay lại nhanh từ Checklist và cải thiện cách tải ghi chú có ảnh hoặc bản vẽ."
+                                         ]
+                    }
+    },
+    {
+        "version":  "1.3.6",
+        "buildNumber":  10,
+        "releaseNotes":  [
+                             "Sửa triệt để lỗi treo màn hình chờ GNote trên Android khi Activity bị tải lại: giữ nguyên FlutterEngine qua FlutterEngineCache, thêm timeout khởi động 15 giây và vòng chờ khi tải lâu.",
+                             "Khắc phục tình trạng tự thoát/reload ứng dụng đang mở và reset bố cục màn hình chính trên HyperOS/Android 14: chỉ cập nhật màn hình khóa (FLAG_LOCK) khi tắt màn hình hoặc đang ở màn hình khóa (ngoại trừ lúc người dùng bấm đặt thủ công).",
+                             "Gộp và khử trùng các lần cập nhật màn hình khóa kèm debounce nét vẽ 1,2 giây giúp vẽ mượt và ổn định hơn."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68997419,
+        "sha256":  "6B4E600614597733D2D3B5F91C6186A29A7086552512F672F14DAAE539718C94",
+        "releaseDate":  "2026-12-29",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6.apk",
+        "desktop":  {
+                        "version":  "1.3.6",
+                        "buildNumber":  10,
+                        "installerFileName":  "GNote-v1.3.6-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6-Setup.exe",
+                        "fileSizeBytes":  10038571,
+                        "sha256Installer":  "54036C5B178E0271DFD2EC0E00BE77315F452818D922FB2B46868ED39C768FC5"
+                    }
+    },
+    {
+        "version":  "1.3.5",
+        "buildNumber":  9,
+        "releaseNotes":  [
+                             "Sửa lỗi ghi chú và bản vẽ chia sẻ trên màn hình khóa Android không tự cập nhật khi người dùng còn lại chỉnh sửa (hỗ trợ cả hai chế độ màn hình khóa, tự nối lại khi mở màn hình hoặc có mạng).",
+                             "Khắc phục tình trạng màn hình đen lâu khi mở GNote trên Android: hiện logo khởi động ngay lập tức, đưa tác vụ widget/báo thức/phông chữ ra nền sau khung hình đầu tiên và gắn lười các tab phụ.",
+                             "Tối ưu mở bản vẽ chung trên điện thoại (giữ đủ vùng tô, lớp, kiểu nét, chữ), chỉ báo bị mời ra khi xác nhận thành viên và cập nhật bộ logo GNote mới."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  69013803,
+        "sha256":  "DD4D98862013356C23D55B8EC22449A9157181BDBD4CE7855296C3DB611AAE50",
+        "releaseDate":  "2026-12-28",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5.apk",
+        "desktop":  {
+                        "version":  "1.3.5",
+                        "buildNumber":  9,
+                        "installerFileName":  "GNote-v1.3.5-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5-Setup.exe",
+                        "fileSizeBytes":  10038941,
+                        "sha256Installer":  "DC810AE832B9A6E91E2224726F76E5BA461937FEC2A00F02DC7357DAD33E4542"
+                    }
+    },
+    {
+        "version":  "1.3.4",
+        "buildNumber":  8,
+        "releaseNotes":  [
+                             "Android đã sửa lỗi ghi chú chia sẻ còn hiện sau khi mở khóa ở chế độ “Vẽ ngay thấy ngay”. Màn hình chính hiển thị lại ảnh bạn đã chọn.",
+                             "Tab Đồng hồ có giao diện tối, hiển thị thời gian còn lại trên từng báo thức và tách riêng Bấm giờ, Hẹn giờ. Nhấn nút ba chấm để xem chi tiết hoặc xóa báo thức.",
+                             "GNote trên Windows nhận đúng phiên bản đã cài khi kiểm tra cập nhật."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68627587,
+        "sha256":  "3699462EA1352AC19D3D0AD20F62A4566AA4AEB2309E1F9B198068309BA9079C",
+        "releaseDate":  "2026-12-27",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4.apk",
+        "desktop":  {
+                        "version":  "1.3.4",
+                        "buildNumber":  8,
+                        "installerFileName":  "GNote-v1.3.4-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4-Setup.exe",
+                        "fileSizeBytes":  9796129,
+                        "sha256Installer":  "D6C110A27D7B1E82CB01D18963A6152A62903EA6243AD9FBF4ECC25DEC3CC79E"
+                    }
+    },
+    {
+        "version":  "1.3.3",
+        "buildNumber":  7,
+        "releaseNotes":  [
+                             "Ẩn hoàn toàn avatar, tên và trạng thái của thành viên đã bị mời ra khỏi ghi chú chia sẻ (cả danh sách thành viên lẫn thanh tiêu đề).",
+                             "Widget tạo nhanh Android (2×1) mới dạng viên thuốc kem ấm kèm tổng số ghi chú hiện tại và 2 nút tròn Vẽ / Ghi chú (+).",
+                             "Thêm tính năng Ghi chú ẩn \u0026 Thư mục cá nhân (kéo sâu hơn 50% màn hình để mở, thông báo gọn \u0027Đã ẩn\u0027) với 3 công tắc bảo mật: Vân tay, Vẽ khóa 9 chấm và Mã PIN 6 số.",
+                             "Android: thêm Màn hình khóa trực tiếp với 2 chế độ chọn linh hoạt — Vẽ ngay thấy ngay (chọn ảnh nền chính) hoặc Cập nhật sau 1–2s (giữ nguyên 100% hình nền chính).",
+                             "Bỏ biểu tượng 4 ô vuông nhỏ trên thẻ ghi chú và tối ưu gọn gàng cấu trúc mã nguồn dự án."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68594599,
+        "sha256":  "A247ABCB2D14EEDED4B879B8882A47EC17E99521247EF6050C3B6D2D205CD240",
+        "releaseDate":  "2026-12-26",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3.apk",
+        "desktop":  {
+                        "version":  "1.3.3",
+                        "buildNumber":  7,
+                        "installerFileName":  "GNote-v1.3.3-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3-Setup.exe",
+                        "fileSizeBytes":  9794132,
+                        "sha256Installer":  "1DFD94E98A27E1A65B1B7029B77BABC6D37AAD79C90306BF74E917C16F02116E"
+                    }
+    },
+    {
+        "version":  "1.3.2",
+        "buildNumber":  6,
+        "releaseNotes":  [
+                             "Windows Desktop: thêm thanh kéo trái/phải đổi kích thước hai vùng Ghi chú \u0026 bản vẽ và vùng hiển thị/soạn thảo bên phải (tự lưu độ rộng, nhấn đúp để đặt lại mặc định).",
+                             "Bộ cài Windows Desktop hiển thị hộp thoại chọn thư mục lưu và cài đặt GNote, đồng thời tự ghi nhớ vị trí khi cập nhật OTA sau này.",
+                             "Bao gồm tối ưu RAM Desktop (CanvasKit CPU + giảm mức bộ nhớ khi chạy nền) và Chế độ Gọn (WinForms) tùy chọn, luôn mở Bản đầy đủ mặc định."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68427682,
+        "sha256":  "4D17A01BBBC5F43E024911AB06D33FB7D9AAC76F8525E1102052CBF351EC19CD",
+        "releaseDate":  "2026-12-26",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2.apk",
+        "desktop":  {
+                        "version":  "1.3.2",
+                        "buildNumber":  6,
+                        "installerFileName":  "GNote-v1.3.2-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2-Setup.exe",
+                        "fileSizeBytes":  9786826,
+                        "sha256Installer":  "5631AD4D61A475F63F4C9B82E2331A0B37A31609EDD8CE8D0131CDBDF08F779A"
+                    }
+    },
+    {
+        "version":  "1.3.1",
+        "buildNumber":  5,
+        "releaseNotes":  [
+                             "Khi bị mời ra khỏi ghi chú chia sẻ, bản ghi chú hiển thị 1 lần trên danh sách kèm nhãn Đã bị mời ra; khi chạm vào sẽ hiện thông báo và tự xóa khỏi danh sách.",
+                             "Sửa công cụ Đổ màu: nhận diện chính xác vùng khép kín (hình tròn/hình vẽ sẵn hoặc nét vẽ tay khép kín, tự đóng khe hở nhỏ) để chỉ tô đúng vùng bên trong thay vì đổ tràn toàn nền.",
+                             "Bản cập nhật dùng để kiểm thử tính năng tự động tải ngầm OTA trong nền từ v1.3.0+4."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68427566,
+        "sha256":  "5B3118EF04B8A1C59FF08F4A26764021A64414836C74C5B23238F8ED4A105352",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1.apk",
+        "desktop":  {
+                        "version":  "1.3.1",
+                        "buildNumber":  5,
+                        "installerFileName":  "GNote-v1.3.1-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1-Setup.exe",
+                        "fileSizeBytes":  9780609,
+                        "sha256Installer":  "A8972BD732455FA01FE92EF21C07AC2A636EA65A1FD188881302D92A2459F032"
+                    }
+    },
+    {
+        "version":  "1.3.0",
+        "buildNumber":  4,
+        "releaseNotes":  [
+                             "Tự động tải ngầm và xác minh bản cập nhật OTA ngay trong nền khi đang sử dụng GNote, kèm thanh tiến độ và nút Cài đặt 1 chạm.",
+                             "Giảm mạnh chiếm dụng RAM trên Windows Desktop (cờ Chromium tiết kiệm bộ nhớ, tạm ngừng WebView2 khi thu nhỏ, giới hạn bộ nhớ đệm ảnh 12 MB và gắn lười các tab phụ).",
+                             "Cho phép thu gọn thanh chức năng bên trái Desktop thành dạng hamburger.",
+                             "Cho phép đổi tên thư mục nhanh bằng cách nhấn trực tiếp vào tên thư mục.",
+                             "Thêm mục đổi ngôn ngữ Tiếng Việt / English trong Cài đặt.",
+                             "Báo thức 1 lần đã reo vẫn hiển thị trong tab Lịch nhưng tự tắt công tắc; bật lại sẽ tự dời sang khung giờ tương lai kế tiếp."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68345598,
+        "sha256":  "1277282E5EEBDCFBA9829FA1A386FCBD53C24B7F7A2212ADD7E00738DB735B95",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0.apk",
+        "desktop":  {
+                        "version":  "1.3.0",
+                        "buildNumber":  4,
+                        "installerFileName":  "GNote-v1.3.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0-Setup.exe",
+                        "fileSizeBytes":  9778437,
+                        "sha256Installer":  "785A7B7FEDA9DCE905F6CD64867BAEC70B0E281CEB76C0BA555A52BA2AC3C952"
+                    }
+    },
+    {
+        "version":  "1.2.0",
+        "buildNumber":  3,
+        "releaseNotes":  [
+                             "Hiển thị ảnh xem trước bản vẽ trực tiếp trên Widget màn hình chính Android (2x2, vừa và lớn) và tự động cập nhật khi sửa nét vẽ.",
+                             "Hiển thị avatar kèm tên người tham gia ở thanh tiêu đề của ghi chú/bản vẽ được chia sẻ, bổ sung lịch sử phiên bản và đá thành viên.",
+                             "Nâng cấp độ mượt khi vẽ trên Android bằng lớp vẽ tách biệt và bộ công cụ vẽ kiểu Paint (23 hình, 6 cọ, đổ màu, hút màu, chọn/xoay/lật, lớp vẽ, bảng màu).",
+                             "Cho phép chuyển đổi danh sách ghi chú giữa 1, 2 và 3 cột.",
+                             "Cải tiến lịch (chi tiết ngày lễ, công cụ tính ngày, nhấn giữ ngày), báo thức toàn màn hình và chia sẻ ghi chú/bản vẽ dạng chữ hoặc ảnh PNG.",
+                             "Hỗ trợ cập nhật trực tiếp (OTA) cho cả Android APK và Windows Desktop."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  68247022,
+        "sha256":  "3E78B33990201621E9361919FFEE470CEAD164923F46ED9750FA51522D02EDFE",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0.apk",
+        "desktop":  {
+                        "version":  "1.2.0",
+                        "buildNumber":  3,
+                        "installerFileName":  "GNote-v1.2.0-Setup.exe",
+                        "installerUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0-Setup.exe",
+                        "fileSizeBytes":  9770980,
+                        "sha256Installer":  "4AF5DD82137B46DADBEF642298F935A5AD1FA784E80A7AD337391BA356F9DD47"
+                    }
+    },
+    {
+        "version":  "1.1.0",
+        "buildNumber":  2,
+        "releaseNotes":  [
+                             "Viết ghi chú có ảnh, chú thích, phông chữ và màu đánh dấu. Chèn bản vẽ và mở lại để chỉnh sửa.",
+                             "Tạo sơ đồ, sắp xếp ghi chú theo thư mục, ghim nhiều mục và chọn ba kích thước widget.",
+                             "Chọn nhiều thứ cho báo thức, bỏ một ngày trong lịch lặp và xem ngày lễ của nhiều quốc gia.",
+                             "Đăng nhập bằng tên, email hoặc Google. Sao lưu lên Cloud, làm việc ngoại tuyến và chia sẻ lời mời cùng chỉnh sửa.",
+                             "Kiểm tra và tải bản cập nhật trực tiếp trong GNote trên Android 8.0 trở lên."
+                         ],
+        "certificateSha256":  "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
+        "fileSizeBytes":  62039168,
+        "sha256":  "2E8D1E18EBD4BBDF47D18019819AAFA86942316382E53F3023EFBEF9E229E559",
+        "releaseDate":  "2026-12-25",
+        "downloadUrl":  "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.1.0/GNote-v1.1.0.apk"
     }
-  },
-  {
-    "version": "2.0.0",
-    "buildNumber": 17,
-    "releaseNotes": [
-      "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
-      "Trong ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
-      "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
-      "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 107974205,
-    "sha256": "E9FE073794E27418501D8C36CA591FE9ABE45EC1EF2628A551D8A519350886B2",
-    "releaseDate": "2026-12-31",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0.apk",
-    "desktop": {
-      "version": "2.0.0",
-      "buildNumber": 17,
-      "installerFileName": "GNote-v2.0.0-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v2.0.0/GNote-v2.0.0-Setup.exe",
-      "fileSizeBytes": 10284568,
-      "sha256Installer": "1D6FAD8448B250BA55560AB6DCC4A0C9C0E978003E10DC138614A7888E11942D",
-      "releaseNotes": [
-        "Trợ lý AI tùy chọn hỗ trợ tóm tắt, viết lại, dịch, tạo Checklist, tạo sơ đồ tư duy và hỏi đáp theo văn bản được chọn.",
-        "Trong bản đầy đủ, mở ghi chú văn bản, bôi đen một đoạn và nhấn biểu tượng lấp lánh cạnh nút hoàn tác. Kiểm tra nội dung trước khi nhấn Gửi tới Gemini.",
-        "Xem trước, sao chép hoặc lưu kết quả thành mục mới. Ghi chú gốc được giữ nguyên. Trợ lý không dùng trong ghi chú ẩn hoặc phòng chia sẻ.",
-        "Cần Internet và khóa Gemini API cá nhân. GNote không lưu khóa sau khi đóng trợ lý. Dùng dự án Free Tier chưa bật thanh toán để tránh phí. Tránh gửi dữ liệu nhạy cảm vì Google có thể dùng nội dung gói miễn phí để cải thiện sản phẩm.",
-        "Bộ cài Windows x64 chưa ký Authenticode."
-      ]
-    }
-  },
-  {
-    "version": "1.7.0",
-    "buildNumber": 16,
-    "releaseNotes": [
-      "Liên kết ghi chú, duyệt sơ đồ tương tác và tạo ghi chú từ mẫu có sẵn hoặc mẫu riêng.",
-      "Mở ghi chú nổi trên Android sau khi cho phép hiển thị trên ứng dụng khác. Theo dõi thói quen theo tuần và chuỗi ngày liên tiếp.",
-      "Ghim, sắp xếp ghi chú và khôi phục từ thùng rác trong 30 ngày. Thêm thẻ, tìm kiếm chung, mục Hôm nay và nhắc việc Checklist.",
-      "Ghi âm, chuyển giọng nói thành chữ, nhận dạng văn bản từ ảnh, quét tài liệu và xuất PDF.",
-      "Nên nâng cấp tất cả thiết bị cùng tài khoản lên 1.7.0 trước khi chỉnh sửa liên kết hoặc mẫu."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 107859433,
-    "sha256": "8922249DF32B6F54AFCA848EDE3C5DAD40931ED498056E6441EFE69A994F84DD",
-    "releaseDate": "2026-12-31",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0.apk",
-    "desktop": {
-      "version": "1.7.0",
-      "buildNumber": 16,
-      "installerFileName": "GNote-v1.7.0-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.7.0/GNote-v1.7.0-Setup.exe",
-      "fileSizeBytes": 10277125,
-      "sha256Installer": "6F452126A3B7CE0FF01AF980DCC39866192AD82EF6730F715CBADABF41EBD039",
-      "releaseNotes": [
-        "Dán nhiều ghi chú lên Desktop, sửa trực tiếp, tùy chỉnh màu sắc, độ đục, vị trí và chế độ luôn ở trên. Có thể tắt khôi phục khi đăng nhập Windows trong menu giấy.",
-        "Liên kết ghi chú, khám phá sơ đồ, dùng mẫu cá nhân và theo dõi thói quen.",
-        "Thùng rác 30 ngày, ghim, thẻ, tìm kiếm chung, Hôm nay và nhắc việc Checklist.",
-        "Ghi âm, nhận dạng văn bản và xuất PDF. Nên dùng 1.7.0 trên mọi thiết bị cùng tài khoản."
-      ]
-    }
-  },
-  {
-    "version": "1.3.7",
-    "buildNumber": 11,
-    "releaseNotes": [
-      "Giữ đủ năm mục điều hướng, sắp xếp lại bốn tab Đồng hồ và đặt nút đổi màu nền cạnh lựa chọn ngôn ngữ.",
-      "Gộp tên và nội dung báo thức vào một ô, hiển thị tên nhạc chuông mặc định và cho phép xóa từng báo thức sau khi reo.",
-      "Nhấn giữ một Checklist để ghim danh sách đó ra màn hình chính trên thiết bị hỗ trợ.",
-      "Giữ kích thước danh sách khi kéo biểu tượng ổ khóa và dành chỗ cho đồng hồ hệ thống trên hình nền màn hình khóa."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 69197243,
-    "sha256": "9B7B331944E4CEEB2493895B73D0E2AF9AD42BD1BDAD546CBCD4CCF44CC59449",
-    "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7.apk",
-    "desktop": {
-      "version": "1.3.7",
-      "buildNumber": 11,
-      "installerFileName": "GNote-v1.3.7-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.7/GNote-v1.3.7-Setup.exe",
-      "fileSizeBytes": 10041345,
-      "sha256Installer": "BBB5E5DEA5775BF1A247550068AD49BEC3CEE7802A36E70B1FB28B3C1412729A",
-      "releaseNotes": [
-        "Báo thức trên Windows hỗ trợ tùy chọn tự xóa sau khi reo.",
-        "Sửa lỗi lưu tiêu đề khi quay lại nhanh từ Checklist và cải thiện cách tải ghi chú có ảnh hoặc bản vẽ."
-      ]
-    }
-  },
-  {
-    "version": "1.3.6",
-    "buildNumber": 10,
-    "releaseNotes": [
-      "Sửa triệt để lỗi treo màn hình chờ GNote trên Android khi Activity bị tải lại: giữ nguyên FlutterEngine qua FlutterEngineCache, thêm timeout khởi động 15 giây và vòng chờ khi tải lâu.",
-      "Khắc phục tình trạng tự thoát/reload ứng dụng đang mở và reset bố cục màn hình chính trên HyperOS/Android 14: chỉ cập nhật màn hình khóa (FLAG_LOCK) khi tắt màn hình hoặc đang ở màn hình khóa (ngoại trừ lúc người dùng bấm đặt thủ công).",
-      "Gộp và khử trùng các lần cập nhật màn hình khóa kèm debounce nét vẽ 1,2 giây giúp vẽ mượt và ổn định hơn."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68997419,
-    "sha256": "6B4E600614597733D2D3B5F91C6186A29A7086552512F672F14DAAE539718C94",
-    "releaseDate": "2026-12-29",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6.apk",
-    "desktop": {
-      "version": "1.3.6",
-      "buildNumber": 10,
-      "installerFileName": "GNote-v1.3.6-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.6/GNote-v1.3.6-Setup.exe",
-      "fileSizeBytes": 10038571,
-      "sha256Installer": "54036C5B178E0271DFD2EC0E00BE77315F452818D922FB2B46868ED39C768FC5"
-    }
-  },
-  {
-    "version": "1.3.5",
-    "buildNumber": 9,
-    "releaseNotes": [
-      "Sửa lỗi ghi chú và bản vẽ chia sẻ trên màn hình khóa Android không tự cập nhật khi người dùng còn lại chỉnh sửa (hỗ trợ cả hai chế độ màn hình khóa, tự nối lại khi mở màn hình hoặc có mạng).",
-      "Khắc phục tình trạng màn hình đen lâu khi mở GNote trên Android: hiện logo khởi động ngay lập tức, đưa tác vụ widget/báo thức/phông chữ ra nền sau khung hình đầu tiên và gắn lười các tab phụ.",
-      "Tối ưu mở bản vẽ chung trên điện thoại (giữ đủ vùng tô, lớp, kiểu nét, chữ), chỉ báo bị mời ra khi xác nhận thành viên và cập nhật bộ logo GNote mới."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 69013803,
-    "sha256": "DD4D98862013356C23D55B8EC22449A9157181BDBD4CE7855296C3DB611AAE50",
-    "releaseDate": "2026-12-28",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5.apk",
-    "desktop": {
-      "version": "1.3.5",
-      "buildNumber": 9,
-      "installerFileName": "GNote-v1.3.5-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.5/GNote-v1.3.5-Setup.exe",
-      "fileSizeBytes": 10038941,
-      "sha256Installer": "DC810AE832B9A6E91E2224726F76E5BA461937FEC2A00F02DC7357DAD33E4542"
-    }
-  },
-  {
-    "version": "1.3.4",
-    "buildNumber": 8,
-    "releaseNotes": [
-      "Android đã sửa lỗi ghi chú chia sẻ còn hiện sau khi mở khóa ở chế độ “Vẽ ngay thấy ngay”. Màn hình chính hiển thị lại ảnh bạn đã chọn.",
-      "Tab Đồng hồ có giao diện tối, hiển thị thời gian còn lại trên từng báo thức và tách riêng Bấm giờ, Hẹn giờ. Nhấn nút ba chấm để xem chi tiết hoặc xóa báo thức.",
-      "GNote trên Windows nhận đúng phiên bản đã cài khi kiểm tra cập nhật."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68627587,
-    "sha256": "3699462EA1352AC19D3D0AD20F62A4566AA4AEB2309E1F9B198068309BA9079C",
-    "releaseDate": "2026-12-27",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4.apk",
-    "desktop": {
-      "version": "1.3.4",
-      "buildNumber": 8,
-      "installerFileName": "GNote-v1.3.4-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.4/GNote-v1.3.4-Setup.exe",
-      "fileSizeBytes": 9796129,
-      "sha256Installer": "D6C110A27D7B1E82CB01D18963A6152A62903EA6243AD9FBF4ECC25DEC3CC79E"
-    }
-  },
-  {
-    "version": "1.3.3",
-    "buildNumber": 7,
-    "releaseNotes": [
-      "Ẩn hoàn toàn avatar, tên và trạng thái của thành viên đã bị mời ra khỏi ghi chú chia sẻ (cả danh sách thành viên lẫn thanh tiêu đề).",
-      "Widget tạo nhanh Android (2×1) mới dạng viên thuốc kem ấm kèm tổng số ghi chú hiện tại và 2 nút tròn Vẽ / Ghi chú (+).",
-      "Thêm tính năng Ghi chú ẩn & Thư mục cá nhân (kéo sâu hơn 50% màn hình để mở, thông báo gọn 'Đã ẩn') với 3 công tắc bảo mật: Vân tay, Vẽ khóa 9 chấm và Mã PIN 6 số.",
-      "Android: thêm Màn hình khóa trực tiếp với 2 chế độ chọn linh hoạt — Vẽ ngay thấy ngay (chọn ảnh nền chính) hoặc Cập nhật sau 1–2s (giữ nguyên 100% hình nền chính).",
-      "Bỏ biểu tượng 4 ô vuông nhỏ trên thẻ ghi chú và tối ưu gọn gàng cấu trúc mã nguồn dự án."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68594599,
-    "sha256": "A247ABCB2D14EEDED4B879B8882A47EC17E99521247EF6050C3B6D2D205CD240",
-    "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3.apk",
-    "desktop": {
-      "version": "1.3.3",
-      "buildNumber": 7,
-      "installerFileName": "GNote-v1.3.3-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.3/GNote-v1.3.3-Setup.exe",
-      "fileSizeBytes": 9794132,
-      "sha256Installer": "1DFD94E98A27E1A65B1B7029B77BABC6D37AAD79C90306BF74E917C16F02116E"
-    }
-  },
-  {
-    "version": "1.3.2",
-    "buildNumber": 6,
-    "releaseNotes": [
-      "Windows Desktop: thêm thanh kéo trái/phải đổi kích thước hai vùng Ghi chú & bản vẽ và vùng hiển thị/soạn thảo bên phải (tự lưu độ rộng, nhấn đúp để đặt lại mặc định).",
-      "Bộ cài Windows Desktop hiển thị hộp thoại chọn thư mục lưu và cài đặt GNote, đồng thời tự ghi nhớ vị trí khi cập nhật OTA sau này.",
-      "Bao gồm tối ưu RAM Desktop (CanvasKit CPU + giảm mức bộ nhớ khi chạy nền) và Chế độ Gọn (WinForms) tùy chọn, luôn mở Bản đầy đủ mặc định."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68427682,
-    "sha256": "4D17A01BBBC5F43E024911AB06D33FB7D9AAC76F8525E1102052CBF351EC19CD",
-    "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2.apk",
-    "desktop": {
-      "version": "1.3.2",
-      "buildNumber": 6,
-      "installerFileName": "GNote-v1.3.2-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.2/GNote-v1.3.2-Setup.exe",
-      "fileSizeBytes": 9786826,
-      "sha256Installer": "5631AD4D61A475F63F4C9B82E2331A0B37A31609EDD8CE8D0131CDBDF08F779A"
-    }
-  },
-  {
-    "version": "1.3.1",
-    "buildNumber": 5,
-    "releaseNotes": [
-      "Khi bị mời ra khỏi ghi chú chia sẻ, bản ghi chú hiển thị 1 lần trên danh sách kèm nhãn Đã bị mời ra; khi chạm vào sẽ hiện thông báo và tự xóa khỏi danh sách.",
-      "Sửa công cụ Đổ màu: nhận diện chính xác vùng khép kín (hình tròn/hình vẽ sẵn hoặc nét vẽ tay khép kín, tự đóng khe hở nhỏ) để chỉ tô đúng vùng bên trong thay vì đổ tràn toàn nền.",
-      "Bản cập nhật dùng để kiểm thử tính năng tự động tải ngầm OTA trong nền từ v1.3.0+4."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68427566,
-    "sha256": "5B3118EF04B8A1C59FF08F4A26764021A64414836C74C5B23238F8ED4A105352",
-    "releaseDate": "2026-12-25",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1.apk",
-    "desktop": {
-      "version": "1.3.1",
-      "buildNumber": 5,
-      "installerFileName": "GNote-v1.3.1-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.1/GNote-v1.3.1-Setup.exe",
-      "fileSizeBytes": 9780609,
-      "sha256Installer": "A8972BD732455FA01FE92EF21C07AC2A636EA65A1FD188881302D92A2459F032"
-    }
-  },
-  {
-    "version": "1.3.0",
-    "buildNumber": 4,
-    "releaseNotes": [
-      "Tự động tải ngầm và xác minh bản cập nhật OTA ngay trong nền khi đang sử dụng GNote, kèm thanh tiến độ và nút Cài đặt 1 chạm.",
-      "Giảm mạnh chiếm dụng RAM trên Windows Desktop (cờ Chromium tiết kiệm bộ nhớ, tạm ngừng WebView2 khi thu nhỏ, giới hạn bộ nhớ đệm ảnh 12 MB và gắn lười các tab phụ).",
-      "Cho phép thu gọn thanh chức năng bên trái Desktop thành dạng hamburger.",
-      "Cho phép đổi tên thư mục nhanh bằng cách nhấn trực tiếp vào tên thư mục.",
-      "Thêm mục đổi ngôn ngữ Tiếng Việt / English trong Cài đặt.",
-      "Báo thức 1 lần đã reo vẫn hiển thị trong tab Lịch nhưng tự tắt công tắc; bật lại sẽ tự dời sang khung giờ tương lai kế tiếp."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68345598,
-    "sha256": "1277282E5EEBDCFBA9829FA1A386FCBD53C24B7F7A2212ADD7E00738DB735B95",
-    "releaseDate": "2026-12-25",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0.apk",
-    "desktop": {
-      "version": "1.3.0",
-      "buildNumber": 4,
-      "installerFileName": "GNote-v1.3.0-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.3.0/GNote-v1.3.0-Setup.exe",
-      "fileSizeBytes": 9778437,
-      "sha256Installer": "785A7B7FEDA9DCE905F6CD64867BAEC70B0E281CEB76C0BA555A52BA2AC3C952"
-    }
-  },
-  {
-    "version": "1.2.0",
-    "buildNumber": 3,
-    "releaseNotes": [
-      "Hiển thị ảnh xem trước bản vẽ trực tiếp trên Widget màn hình chính Android (2x2, vừa và lớn) và tự động cập nhật khi sửa nét vẽ.",
-      "Hiển thị avatar kèm tên người tham gia ở thanh tiêu đề của ghi chú/bản vẽ được chia sẻ, bổ sung lịch sử phiên bản và đá thành viên.",
-      "Nâng cấp độ mượt khi vẽ trên Android bằng lớp vẽ tách biệt và bộ công cụ vẽ kiểu Paint (23 hình, 6 cọ, đổ màu, hút màu, chọn/xoay/lật, lớp vẽ, bảng màu).",
-      "Cho phép chuyển đổi danh sách ghi chú giữa 1, 2 và 3 cột.",
-      "Cải tiến lịch (chi tiết ngày lễ, công cụ tính ngày, nhấn giữ ngày), báo thức toàn màn hình và chia sẻ ghi chú/bản vẽ dạng chữ hoặc ảnh PNG.",
-      "Hỗ trợ cập nhật trực tiếp (OTA) cho cả Android APK và Windows Desktop."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 68247022,
-    "sha256": "3E78B33990201621E9361919FFEE470CEAD164923F46ED9750FA51522D02EDFE",
-    "releaseDate": "2026-12-25",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0.apk",
-    "desktop": {
-      "version": "1.2.0",
-      "buildNumber": 3,
-      "installerFileName": "GNote-v1.2.0-Setup.exe",
-      "installerUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.2.0/GNote-v1.2.0-Setup.exe",
-      "fileSizeBytes": 9770980,
-      "sha256Installer": "4AF5DD82137B46DADBEF642298F935A5AD1FA784E80A7AD337391BA356F9DD47"
-    }
-  },
-  {
-    "version": "1.1.0",
-    "buildNumber": 2,
-    "releaseNotes": [
-      "Viết ghi chú có ảnh, chú thích, phông chữ và màu đánh dấu. Chèn bản vẽ và mở lại để chỉnh sửa.",
-      "Tạo sơ đồ, sắp xếp ghi chú theo thư mục, ghim nhiều mục và chọn ba kích thước widget.",
-      "Chọn nhiều thứ cho báo thức, bỏ một ngày trong lịch lặp và xem ngày lễ của nhiều quốc gia.",
-      "Đăng nhập bằng tên, email hoặc Google. Sao lưu lên Cloud, làm việc ngoại tuyến và chia sẻ lời mời cùng chỉnh sửa.",
-      "Kiểm tra và tải bản cập nhật trực tiếp trong GNote trên Android 8.0 trở lên."
-    ],
-    "certificateSha256": "1c687ef2e7d26f2f2e85ca1194670ae3e77f523779c15c9ead9f92d3aeae6aa6",
-    "fileSizeBytes": 62039168,
-    "sha256": "2E8D1E18EBD4BBDF47D18019819AAFA86942316382E53F3023EFBEF9E229E559",
-    "releaseDate": "2026-12-25",
-    "downloadUrl": "https://github.com/Hoangbui000/gnote-updates/releases/download/v1.1.0/GNote-v1.1.0.apk"
-  }
 ]
